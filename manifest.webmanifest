@@ -1,0 +1,15 @@
+{
+  "name": "Flappy Chicken",
+  "short_name": "Flappy Chicken",
+  "description": "A Flappy Bird style arcade game with Faithful 32x Minecraft textures. Flap a chicken between cactus pipes, earn feathers and unlock skins.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10180e",
+  "theme_color": "#1d2b1a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
