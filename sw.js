@@ -1,4 +1,4 @@
-const CACHE = 'flappy-chicken-v1';
+const CACHE = 'flappy-chicken-v2';
 const ASSETS = [
   './',
   './index.html',
